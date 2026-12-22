@@ -6159,6 +6159,22 @@
         "special": "none"
       },
       "story": "Your monkey evolved randomly!"
+    },
+    {
+      "timestamp": "2026-12-22T06:25:06.832544",
+      "dna_hash": "04b61e50fa210ac8",
+      "generation": 1,
+      "mutation_count": 226,
+      "rarity_score": 46.666666666666664,
+      "traits": {
+        "body_color": "green",
+        "face_expression": "curious",
+        "accessory": "simple_hat",
+        "pattern": "quantum",
+        "background": "dimension_rift",
+        "special": "none"
+      },
+      "story": "Your monkey evolved randomly!"
     }
   ]
 }
